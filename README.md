@@ -8,4 +8,9 @@ I’m a data scientist at Hilti in Bavaria. I studied computer science at IIT Bo
 
 **Can I just say it out loud?** [VoxRouter](https://github.com/Yash03x/voxrouter) lets me talk to coding tools on my Mac. The tricky part was deciding [what to pass along](https://github.com/Yash03x/voxrouter/blob/main/docs/handoff.md) when one hits a usage limit.
 
+I also went back to two questions from my BTech and built new experiments for both.
+
+- **Does an agent need all eight skills?** Give two actors different options in [a four-room maze](https://yash03x.github.io/options/), then [take a skill away in seven arcade games](https://yash03x.github.io/options/#games). You can run the [trained agents](https://github.com/Yash03x/Yash03x.github.io/tree/research/options-in-rl) locally.
+- **Can one number trace a hand?** [Try a brightness cutoff](https://yash03x.github.io/hand-xray/) on a simulated hand, then see how [a U-Net I trained on X-rays](https://github.com/Yash03x/hand-xray-segmentation) handles the faint fingertips.
+
 [My website](https://yash03x.github.io/) · [Project notes](https://yash03x.github.io/#notes) · [LinkedIn](https://www.linkedin.com/in/yashmailapalli/)
