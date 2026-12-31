@@ -10,7 +10,7 @@ I’m a data scientist at Hilti in Bavaria. I studied computer science at IIT Bo
 
 I also went back to two questions from my BTech and built new experiments for both.
 
-- **Does an agent need all eight skills?** Give two actors different options in [a four-room maze](https://yash03x.github.io/options/), then [take a skill away in seven arcade games](https://yash03x.github.io/options/#games). You can run the [trained agents](https://github.com/Yash03x/Yash03x.github.io/tree/research/options-in-rl) locally.
+- **Does an agent need all eight skills?** In [one Seaquest episode](https://yash03x.github.io/options/?actor=0&decision=7#games), my agent made seven decisions and picked skill 2 every time. [Choose skills in a maze](https://yash03x.github.io/options/#trained) or [run the agents from all seven games](https://github.com/Yash03x/options-in-rl).
 - **Can one number trace a hand?** [Try a brightness cutoff](https://yash03x.github.io/hand-xray/) on a simulated hand, then see how [a U-Net I trained on X-rays](https://github.com/Yash03x/hand-xray-segmentation) handles the faint fingertips.
 
 [My website](https://yash03x.github.io/) · [Project notes](https://yash03x.github.io/#notes) · [LinkedIn](https://www.linkedin.com/in/yashmailapalli/)
